@@ -76,7 +76,7 @@ This flow kicks off when the frontend needs a nonce from the backend.
 
 ---
 
-### 🔑 2. `login` Function Flow
+### 2. `login` Function Flow
 
 This is triggered when the user signs the nonce and sends it to the server for verification.
 
